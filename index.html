@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gold Cinema</title>
+    <link rel="stylesheet" href="456.css">
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">GOLD CINEMA 🎬</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#production-section">Production</a>
+            <a href="#auth-section">Register/Login</a>
+               <a href="#" class="advisor-link"><i class="fas fa-user-shield"></i> Advisor Portal</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h1>EXPERIENCE THE MAGIC OF CINEMA</h1>
+                <P>
+                    Book tickets for your favourite movies, plays, and concert effortlessly with Gold Cinema.
+                </P>
+                <a href="#production-section"  class="btn primary btn">BROWSE SHOWS</a>
+            </div>
+        </section>
+
+        <section id="auth-section"class="auth-section">
+            <h2>Welcome to Gold Cinema</h2>
+            <div class="form-toggle"><button id="showRegister"
+            class="toggle-btn active">Register</button>
+        <button id="showLogin" class="toggle-btn">Login</button>
+     </div>
+
+     <form id="registerForm" class="auth-form ">
+        <h3>Customer Registration</h3>
+        <div class="form-group">
+            <label for="regFirstName">First Name</label>
+            <input type="text" id="regFirstName" name="firstName" required>
+        </div>
+        <div class="form-group">
+            <label for="regLastName">Last Name</label>
+            <input type="text" id="regLastName" name="lastName" required>
+
+        </div>
+        <div class="form-group full width">
+            <label for="regAdress">Residential Adress</label>
+            <input type="text" id="regAdress" name="adress" required>
+        </div>
+        <div class="form-group">
+            <label for="regCity">City</label>
+            <input type="text" id="regCity" name="city" required>
+        </div>
+        <div class="form-group">
+            <label for="regZipCode">ZIP</label>
+            <input type="text" id="regZipCode" name="zipCode" required>
+        </div>
+        <div class="form-group">
+            <label for="regMobile">Mobile</label>
+            <input type="tel" id="regMobile" name="Mobile" required>
+
+        </div>
+        <div>
+            <label for="regEmail">Email</label>
+            <input type="email" id="regEmail" name="email" required>
+        </div>
+        <button type="submit" class="btn-primary-btn full-width">Register Customer</button>
+
+        <p id="registration-message" class="message-area"></p>
+        </form>
+        <form id="loginForm" class="auth-form hidden">
+            <h3>Customer Login</h3>
+            <div class="form-group full-width">
+                <label for="loginEmail">Email</label>
+                <input type="email" id="loginEmail" name="email" required>
+            </div>
+            <div class="form-group full-width">
+                <label for="loginPassword">Password</label>
+                <input type="password" id="loginPassword" name="password" required>
+            </div>
+            <button type="submit" class="btn-primary-btn full-width">Login</button>
+            <p id="login-message" class="message-area"></p>
+        </form>
+
+        </section>
+
+        <section id="production-section" class=" container production-section">
+            <h2>Upcoming  Attraction</h2>
+            <div class="filter-buttons">
+                <button class="btn filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn active" data-filter="movie">Movie</button>
+                <button class="btn filter-btn" data-filter="play">Plays</button>
+                <button class="btn filter-btn" data-filter="concert">Concerts</button>
+            </div>
+            <div id="production-list" class="production-grid"></div>
+
+        </section>
+
+        <section class="container special-offers">
+            <h2>Special Offers</h2>
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <h3>Join Our Loyalty Program</h3>
+                    <p>Get exclusive discountss, early bird acess, and special perks.</p>
+                    <button class="btn-secondary-btn">Learn  More</button>
+                </div>
+                <div class="offer-card">
+                    <h3>Family Pack Deals</h3>
+                    <p>Bring the whole family and save on selected production.</p>
+                    <button class="btn-secondary-btn">View Deals</button>
+
+                </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer-content container">
+            <p>&copy; 2024 Gold Cinema. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    
+</body>
+</html>
